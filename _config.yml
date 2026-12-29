@@ -1,0 +1,41 @@
+title: "The Generative Triangle / Генеративный треугольник"
+description: "A system for describing the interaction between a user and a generative model. English and Russian versions."
+author: "Alexander Zabara"
+
+# Site settings
+url: "https://generativetriangle.github.io"
+
+# Theme — minimal, no decoration
+theme: jekyll-theme-minimal
+
+# Markdown processor
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Build settings
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+# SEO
+twitter:
+  card: summary_large_image
+social:
+  name: "The Generative Triangle"
+  links:
+    - https://generativetriangle.github.io
+
+# Open Graph image
+og_image: /appendix/og-image.png
+
+# Files to include / exclude
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
+
+# Permalink style
+permalink: pretty
