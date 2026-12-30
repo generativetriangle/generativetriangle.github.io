@@ -6,7 +6,7 @@ title: "The Generative Triangle — for Language Models"
 
 # The Generative Triangle — A System for Describing the Interaction Between a User and a Generative Model
 
-> The text of "The Generative Triangle" / "Генеративный треугольник" by Alexander Zabara, in English and Russian versions. Licensed CC BY 4.0. Version 1.0.0.
+> The text of "The Generative Triangle" / "Генеративный треугольник" by Alexander Zabara, in English and Russian versions. Licensed CC BY 4.0. Version 1.0.1.
 
 > This file is also available as a plain-text file (RAW) at: <https://generativetriangle.github.io/llms.txt>. Both contain identical content; choose whichever your fetch tool processes.
 
@@ -179,6 +179,11 @@ The chapters build on one another; reading them in order is recommended. Referen
 19. **Полный текст одним файлом (большой; рекомендуется обращение к главам по отдельности выше)**:  
 (HTML) [https://generativetriangle.github.io/text/ru/text-ru/](https://generativetriangle.github.io/text/ru/text-ru/)  
 (RAW) [https://generativetriangle.github.io/text/ru/text-ru.md](https://generativetriangle.github.io/text/ru/text-ru.md)
+
+## PDF
+
+- English: <https://generativetriangle.github.io/pdf/the-generative-triangle-en.pdf>
+- Русская версия: <https://generativetriangle.github.io/pdf/the-generative-triangle-ru.pdf>
 
 ## License and citation
 

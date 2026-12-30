@@ -3,7 +3,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25789168.svg)](https://doi.org/10.5281/zenodo.25789168)
 
-**Version 1.0.0** — December 2026
+**Version 1.0.1** — December 2026
 
 This repository contains the text of *The Generative Triangle* / "Генеративный треугольник" by Alexander Zabara in its English and Russian versions.
 
@@ -20,6 +20,10 @@ This repository contains the text of *The Generative Triangle* / "Генерат
 - **`/text/ru/`** — Русская версия: 16 глав и постскриптум отдельными файлами, ссылки (`references.md`) и полный текст в `text-ru.md`.
 
    **`/text/ru/`** — The Russian version: 16 chapters and the postscript as separate files, the references (`references.md`), and the full text in `text-ru.md`.
+
+- **`/pdf/`** — The full text in PDF: `the-generative-triangle-en.pdf` (English) and `the-generative-triangle-ru.pdf` (Russian).
+
+   **`/pdf/`** — Полный текст в PDF: `the-generative-triangle-en.pdf` (английский) и `the-generative-triangle-ru.pdf` (русский).
 
 - **`/appendix/`** — The project emblem in several formats (PNG and ICO).
 
