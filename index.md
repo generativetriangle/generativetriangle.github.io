@@ -8,6 +8,8 @@ description: "A system for describing the interaction between a user and a gener
 
 ## A System for Describing the Interaction Between a User and a Generative Model / Система описания взаимодействия пользователя и генеративной модели
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25789168.svg)](https://doi.org/10.5281/zenodo.25789168)
+
 **Version 1.0.0** — December 2026
 
 This site is the canonical home of *The Generative Triangle* / "Генеративный треугольник" by Alexander Zabara — a system for describing the interaction between a user and a generative model — in its English and Russian versions.
@@ -94,6 +96,14 @@ The text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4
 
 ---
 
+## Persistent identifier (DOI) / Постоянный идентификатор
+
+This project is permanently archived at [Zenodo](https://doi.org/10.5281/zenodo.25789168) under the concept DOI **`10.5281/zenodo.25789168`** (always pointing to the latest version).
+
+Проект постоянно архивирован на [Zenodo](https://doi.org/10.5281/zenodo.25789168) под концептуальным DOI **`10.5281/zenodo.25789168`** (всегда указывает на последнюю версию).
+
+---
+
 ## Imprint / Выходные данные
 
 **Author / Автор:** Alexander Zabara / Александр Забара  
@@ -101,13 +111,14 @@ The text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4
 **Version / Версия:** 1.0.0 — December 2026 / декабрь 2026  
 **Languages / Языки:** English, Russian — equivalent authorial versions / английский, русский — равноправные авторские версии  
 **License / Лицензия:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
-**URL:** [https://generativetriangle.github.io](https://generativetriangle.github.io)
+**URL:** [https://generativetriangle.github.io](https://generativetriangle.github.io)  
+**DOI:** [10.5281/zenodo.25789169](https://doi.org/10.5281/zenodo.25789169) (this version / эта версия); [10.5281/zenodo.25789168](https://doi.org/10.5281/zenodo.25789168) (all versions / все версии)
 
 **How to cite / Как цитировать:**
 
-> Zabara, Alexander. *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*. 2026. CC BY 4.0. https://generativetriangle.github.io
+> Zabara, Alexander. *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*. 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.25789169
 
-> Забара, Александр. *Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели*. 2026. CC BY 4.0. https://generativetriangle.github.io
+> Забара, Александр. *Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели*. 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.25789169
 
 ---
 

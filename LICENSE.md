@@ -17,7 +17,7 @@ Under the following terms:
 
 Standard attribution form:
 
-> Alexander Zabara. *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*. 2026. https://generativetriangle.github.io. CC BY 4.0.
+> Alexander Zabara. *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*. 2026. https://doi.org/10.5281/zenodo.25789169. CC BY 4.0.
 
 Full text of the license: https://creativecommons.org/licenses/by/4.0/legalcode
 
@@ -37,7 +37,7 @@ The project emblem — files in `/appendix/` — is © 2025 Alexander Zabara. Us
 
 Стандартная форма указания авторства:
 
-> Забара, Александр. *Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели*. 2026. https://generativetriangle.github.io. CC BY 4.0.
+> Забара, Александр. *Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели*. 2026. https://doi.org/10.5281/zenodo.25789169. CC BY 4.0.
 
 ### II. Эмблема и другие ресурсы
 
