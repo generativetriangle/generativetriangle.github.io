@@ -709,9 +709,9 @@ If the system of interaction described here is correct, evaluations made with it
 
 But whatever the outcome of such checks, research in the field of interaction between humans and generative models will add to the common accumulated experience and help strengthen the foundation of communication on which both people and generative models will be able to rely in the future.
 
-**Postscript**
+# Postscript
 
-A triadic structure similar to the one described in this work can also be found in other phenomena of human culture — in art, literature, philosophy, science, and religion. This work belongs to a series of studies of interactions in various fields of culture and continues *The Photography Triangle* from the same series.
+A triadic structure similar to the one described in this work can also be found in other phenomena of human culture — in art, literature, philosophy, science, and religion. This work belongs to a series of studies of interactions in various fields of culture and continues **[The Photography Triangle](https://photographytriangle.github.io)** from the same series.
 
 # References
 

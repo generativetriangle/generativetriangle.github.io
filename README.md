@@ -11,13 +11,13 @@ This repository contains the text of *The Generative Triangle* / "Генерат
 
 ## What is here / Что здесь
 
-- **`/text/en/`** — The English version: 16 chapters as separate files, the references (`references.md`), and the full text in `text-en.md`.
+- **`/text/en/`** — The English version: 16 chapters and the postscript as separate files, the references (`references.md`), and the full text in `text-en.md`.
 
-   **`/text/en/`** — Английская версия: 16 глав отдельными файлами, ссылки (`references.md`) и полный текст в `text-en.md`.
+   **`/text/en/`** — Английская версия: 16 глав и постскриптум отдельными файлами, ссылки (`references.md`) и полный текст в `text-en.md`.
 
-- **`/text/ru/`** — Русская версия: 16 глав отдельными файлами, ссылки (`references.md`) и полный текст в `text-ru.md`.
+- **`/text/ru/`** — Русская версия: 16 глав и постскриптум отдельными файлами, ссылки (`references.md`) и полный текст в `text-ru.md`.
 
-   **`/text/ru/`** — The Russian version: 16 chapters as separate files, the references (`references.md`), and the full text in `text-ru.md`.
+   **`/text/ru/`** — The Russian version: 16 chapters and the postscript as separate files, the references (`references.md`), and the full text in `text-ru.md`.
 
 - **`/appendix/`** — The project emblem in several formats (PNG and ICO).
 

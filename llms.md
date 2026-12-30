@@ -90,11 +90,15 @@ The chapters build on one another; reading them in order is recommended. Referen
 (HTML) [https://generativetriangle.github.io/text/en/chapter_16/](https://generativetriangle.github.io/text/en/chapter_16/)  
 (RAW) [https://generativetriangle.github.io/text/en/chapter_16.md](https://generativetriangle.github.io/text/en/chapter_16.md)
 
-17. **References**:  
+17. **Postscript**:  
+(HTML) [https://generativetriangle.github.io/text/en/postscript/](https://generativetriangle.github.io/text/en/postscript/)  
+(RAW) [https://generativetriangle.github.io/text/en/postscript.md](https://generativetriangle.github.io/text/en/postscript.md)
+
+18. **References**:  
 (HTML) [https://generativetriangle.github.io/text/en/references/](https://generativetriangle.github.io/text/en/references/)  
 (RAW) [https://generativetriangle.github.io/text/en/references.md](https://generativetriangle.github.io/text/en/references.md)
 
-18. **Full text in a single file (large; reading by chapter above is recommended)**:  
+19. **Full text in a single file (large; reading by chapter above is recommended)**:  
 (HTML) [https://generativetriangle.github.io/text/en/text-en/](https://generativetriangle.github.io/text/en/text-en/)  
 (RAW) [https://generativetriangle.github.io/text/en/text-en.md](https://generativetriangle.github.io/text/en/text-en.md)
 
@@ -164,11 +168,15 @@ The chapters build on one another; reading them in order is recommended. Referen
 (HTML) [https://generativetriangle.github.io/text/ru/chapter_16/](https://generativetriangle.github.io/text/ru/chapter_16/)  
 (RAW) [https://generativetriangle.github.io/text/ru/chapter_16.md](https://generativetriangle.github.io/text/ru/chapter_16.md)
 
-17. **Ссылки**:  
+17. **Постскриптум**:  
+(HTML) [https://generativetriangle.github.io/text/ru/postscript/](https://generativetriangle.github.io/text/ru/postscript/)  
+(RAW) [https://generativetriangle.github.io/text/ru/postscript.md](https://generativetriangle.github.io/text/ru/postscript.md)
+
+18. **Ссылки**:  
 (HTML) [https://generativetriangle.github.io/text/ru/references/](https://generativetriangle.github.io/text/ru/references/)  
 (RAW) [https://generativetriangle.github.io/text/ru/references.md](https://generativetriangle.github.io/text/ru/references.md)
 
-18. **Полный текст одним файлом (большой; рекомендуется обращение к главам по отдельности выше)**:  
+19. **Полный текст одним файлом (большой; рекомендуется обращение к главам по отдельности выше)**:  
 (HTML) [https://generativetriangle.github.io/text/ru/text-ru/](https://generativetriangle.github.io/text/ru/text-ru/)  
 (RAW) [https://generativetriangle.github.io/text/ru/text-ru.md](https://generativetriangle.github.io/text/ru/text-ru.md)
 
