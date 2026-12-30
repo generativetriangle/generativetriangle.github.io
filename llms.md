@@ -188,5 +188,5 @@ The chapters build on one another; reading them in order is recommended. Referen
 ## License and citation
 
 - The text is published under **CC BY 4.0**.
-- Standard citation form: *Alexander Zabara, The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model, 2026, https://doi.org/10.5281/zenodo.25789169, CC BY 4.0.*
-- DOI: 10.5281/zenodo.25789169 (this version); 10.5281/zenodo.25789168 (all versions, always resolves to the latest).
+- Standard citation form: *Alexander Zabara, The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model, 2026, https://doi.org/10.5281/zenodo.25798401, CC BY 4.0.*
+- DOI: 10.5281/zenodo.25798401 (this version); 10.5281/zenodo.25789168 (all versions, always resolves to the latest).

@@ -61,13 +61,13 @@ If you cite this work, please use:
 
 При цитировании используйте:
 
-> Zabara, Alexander. *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*. 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.25789169
+> Zabara, Alexander. *The Generative Triangle: A System for Describing the Interaction Between a User and a Generative Model*. 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.25798401
 
-> Забара, Александр. *Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели*. 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.25789169
+> Забара, Александр. *Генеративный треугольник: Система описания взаимодействия пользователя и генеративной модели*. 2026. CC BY 4.0. https://doi.org/10.5281/zenodo.25798401
 
-The persistent DOI for this version is **`10.5281/zenodo.25789169`**. The concept DOI (always pointing to the latest version) is **`10.5281/zenodo.25789168`**.
+The persistent DOI for this version is **`10.5281/zenodo.25798401`**. The concept DOI (always pointing to the latest version) is **`10.5281/zenodo.25789168`**.
 
-Постоянный DOI данной версии — **`10.5281/zenodo.25789169`**. Концептуальный DOI (всегда указывает на последнюю версию) — **`10.5281/zenodo.25789168`**.
+Постоянный DOI данной версии — **`10.5281/zenodo.25798401`**. Концептуальный DOI (всегда указывает на последнюю версию) — **`10.5281/zenodo.25789168`**.
 
 ---
 
